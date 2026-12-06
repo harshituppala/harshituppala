@@ -11,7 +11,7 @@ I’m Harshit, a computer science student at Memorial University of Newfoundland
 
 I’m interested in the whole process: building something useful, getting it deployed, and figuring out what needs to improve once it runs.
 
-[Portfolio](https://harshit-uppala-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/harshit-kumar-uppala-8b65271a5)
+[Portfolio](https://d3u8ln2fi2f426.cloudfront.net) · [LinkedIn](https://www.linkedin.com/in/harshit-kumar-uppala-8b65271a5) · [Email](mailto:harshit.uppala.2@gmail.com)
 
 ## What I’m building
 
@@ -25,13 +25,13 @@ An RFP asks for recovery within four hours. The capability register promises eig
 
 The review lab uses fictional data and runs on free hosting, so the first visit can be slow. Setup instructions, test reports and remaining work are in the repository.
 
-## Cloud work
+## Cloud & certifications
 
-I’ve earned **AWS Certified Cloud Practitioner** and am preparing for **Solutions Architect – Associate**.
+I’ve earned **AWS Certified Solutions Architect – Associate** (December 2026) and **AWS Certified Cloud Practitioner**.
 
 In ATLAS, I’ve tested an optional Amazon Bedrock path for document assessment. The [validation notes](https://github.com/harshituppala/atlas-chaoslab/blob/main/docs/bedrock-live-validation.md) include the model’s mistakes as well as its results. The public demo uses an offline baseline; it is not an AWS-hosted application.
 
-The projects also cover Docker packaging, PostgreSQL access controls, CI checks and a [backup-and-restore drill](https://github.com/harshituppala/atlas-chaoslab/blob/main/docs/adr/023-logical-backup-restore-drill.md). The review lab currently runs on Render, and the portfolio runs on Vercel.
+The projects also cover Docker packaging, PostgreSQL access controls, GitHub Actions CI checks, and a [backup-and-restore drill](https://github.com/harshituppala/atlas-chaoslab/blob/main/docs/adr/023-logical-backup-restore-drill.md). The review lab runs on Render, and my [portfolio](https://d3u8ln2fi2f426.cloudfront.net) runs on AWS S3 and CloudFront.
 
 ## Applied AI learning
 
@@ -39,4 +39,4 @@ Earned the Claude Academy course completion badge for [Building effective human-
 
 ## Tools in these projects
 
-Python and FastAPI for services; React and TypeScript for the interfaces; SQL and PostgreSQL for persistence. Docker, pytest and browser tests cover packaging and checks. The READMEs explain where each tool fits.
+Python, FastAPI, LangGraph, LangChain, and PyTorch for backend services and AI workflows; React and TypeScript for interfaces; SQL, PostgreSQL, and `pgvector` for persistence; C/C++, Linux, Docker, pytest, browser tests, and GitHub Actions CI for systems, packaging, and verification. The READMEs explain where each tool fits.
