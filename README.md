@@ -2,41 +2,40 @@
   <source media="(max-width: 520px) and (prefers-color-scheme: dark)" srcset="assets/career-dark-mobile.svg">
   <source media="(max-width: 520px)" srcset="assets/career-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
-  <img src="assets/career-light.svg" alt="Harshit Uppala — Applied AI, Cloud, DevOps and Software Engineering." width="1200">
+  <img src="assets/career-light.svg" alt="Harshit Uppala: Applied AI, Cloud, and Software Engineering." width="1200">
 </picture>
 
-# Hi, I’m Harshit.
+# Hi, I'm Harshit.
 
-I’m Harshit, a computer science student at Memorial University of Newfoundland graduating in December 2026. I’m working toward a career across applied AI, cloud, DevOps and software engineering.
-
-I’m interested in the whole process: building something useful, getting it deployed, and figuring out what needs to improve once it runs.
+I'm graduating in December 2026 from Memorial University of Newfoundland with a B.Sc. in Computer Science and a Minor in Business Administration (3.5/4.0 GPA). I build full stack web applications, reliable database backed workflows, hybrid retrieval pipelines, and reproducible AI evaluation tooling.
 
 [Portfolio](https://d3u8ln2fi2f426.cloudfront.net) · [LinkedIn](https://www.linkedin.com/in/harshit-kumar-uppala-8b65271a5) · [Email](mailto:harshit.uppala.2@gmail.com)
 
-## What I’m building
+## Featured Work
 
-### [ATLAS + CHAOSLAB](https://github.com/harshituppala/atlas-chaoslab)
+### [ATLAS and CHAOSLAB](https://github.com/harshituppala/atlas-chaoslab)
 
-An RFP asks for recovery within four hours. The capability register promises eight. **ATLAS** puts the requirement and source passage beside the assessment so a reviewer can check the mismatch.
+An RFP asks for recovery within four hours. The capability register promises eight. **ATLAS** puts the requirement, retrieved source passage, and human review decision side by side using leased PostgreSQL jobs, transactional publication, version checked concurrent edits, and hybrid BM25 plus `pgvector` retrieval.
 
-**CHAOSLAB** tests the workflow’s outputs: what it extracted, which evidence it cited, and what happened when a tool failed. It also compares saved runs, keeping regressions and missing cases visible.
+**CHAOSLAB** independently scores extraction labels, evidence relations, citation spans, and missing predictions across saved runs using offline JSONL replay. On a frozen 123 contract ContractNLI test split (2,091 claims), Claude Haiku 4.5 scored 77.5% label accuracy, 49.4% joint label and exact evidence correctness, and 33.5% exact complete evidence across 1,188 evidence bearing claims.
 
-[Open the review lab](https://atlas-review-lab.onrender.com) · [Read the case study](https://github.com/harshituppala/atlas-chaoslab/blob/main/docs/case-study.md)
+[Open Live Demo](https://atlas-review-lab.onrender.com) · [Architecture](https://github.com/harshituppala/atlas-chaoslab/blob/main/docs/architecture.md) · [Design Decisions](https://github.com/harshituppala/atlas-chaoslab/blob/main/docs/design-decisions.md) · [ContractNLI Evaluation](https://github.com/harshituppala/atlas-chaoslab/blob/main/docs/contractnli-evaluation.md)
 
-The review lab uses fictional data and runs on free hosting, so the first visit can be slow. Setup instructions, test reports and remaining work are in the repository.
+### [LangGraph Integration for Tailscale Aperture (PR #15)](https://github.com/tailscale/aperture-recipes/pull/15)
 
-## Cloud & certifications
+Contributed a community tool integration recipe and runnable two node `StateGraph` verification script to `tailscale/aperture-recipes`, showing how to route Python `ChatOpenAI` and `ChatAnthropic` LangGraph workflows through Tailscale Aperture with zero local API keys.
 
-I’ve earned **AWS Certified Solutions Architect – Associate** (December 2026) and **AWS Certified Cloud Practitioner**.
+### Experience
 
-In ATLAS, I’ve tested an optional Amazon Bedrock path for document assessment. The [validation notes](https://github.com/harshituppala/atlas-chaoslab/blob/main/docs/bedrock-live-validation.md) include the model’s mistakes as well as its results. The public demo uses an offline baseline; it is not an AWS-hosted application.
+* **Software Development Intern, Zump (Rapido Ride)** (Jan 2025 to Sep 2025, St. John's, NL): Contributed to dynamic surge pricing algorithm logic and iOS mobile app development for a local ride sharing and cab platform.
 
-The projects also cover Docker packaging, PostgreSQL access controls, GitHub Actions CI checks, and a [backup-and-restore drill](https://github.com/harshituppala/atlas-chaoslab/blob/main/docs/adr/023-logical-backup-restore-drill.md). The review lab runs on Render, and my [portfolio](https://d3u8ln2fi2f426.cloudfront.net) runs on AWS S3 and CloudFront.
+## Certifications
 
-## Applied AI learning
+* **AWS Certified Solutions Architect, Associate** (Amazon Web Services, Earned December 2026)
+* **AWS Certified Cloud Practitioner** (Amazon Web Services, Earned September 2026, [Verify](https://www.credly.com/badges/051df663-9196-4aba-905b-3a3ed78246d7/linked_in_profile))
+* **Building Effective Human Agent Teams (beta)** (Anthropic Claude Academy, November 2026, [Verify](https://academy.claude.com/verify/e603a25ac97ee4d0fd1b0f1503fee136))
+* **Building AI Agents with MongoDB** (MongoDB, November 2026, [Verify](https://www.credly.com/badges/feb55f34-9f4a-4a50-9c68-bed52ae9161f/linked_in_profile))
 
-Earned the Claude Academy course completion badge for [Building effective human-agent teams (beta)](https://academy.claude.com/verify/e603a25ac97ee4d0fd1b0f1503fee136) on November 12, 2026.
+## Core Stack
 
-## Tools in these projects
-
-Python, FastAPI, LangGraph, LangChain, and PyTorch for backend services and AI workflows; React and TypeScript for interfaces; SQL, PostgreSQL, and `pgvector` for persistence; C/C++, Linux, Docker, pytest, browser tests, and GitHub Actions CI for systems, packaging, and verification. The READMEs explain where each tool fits.
+Python, TypeScript, JavaScript, SQL, C/C++, FastAPI, React, PostgreSQL, `pgvector`, Docker, Linux, AWS, LangGraph, LangChain, PyTorch, Amazon Bedrock, pytest, and GitHub Actions CI.
