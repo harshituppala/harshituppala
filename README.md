@@ -7,7 +7,7 @@
 
 # Hi, I'm Harshit.
 
-I'm graduating in December 2026 from Memorial University of Newfoundland with a B.Sc. in Computer Science and a Minor in Business Administration (3.5/4.0 GPA). I build full stack web applications, reliable database backed workflows, hybrid retrieval pipelines, and reproducible AI evaluation tooling.
+I'm graduating in December 2026 from Memorial University of Newfoundland with a B.Sc. in Computer Science and a Minor in Business Administration (3.5/4.0 CS Major GPA). I build full stack web applications, reliable database backed workflows, hybrid retrieval pipelines, and reproducible AI evaluation tooling.
 
 [Portfolio](https://d3u8ln2fi2f426.cloudfront.net) · [LinkedIn](https://www.linkedin.com/in/harshit-kumar-uppala-8b65271a5) · [Email](mailto:harshit.uppala.2@gmail.com)
 
