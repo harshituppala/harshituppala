@@ -7,7 +7,9 @@
 
 # Hi, I'm Harshit.
 
-I'm a software engineer in St. John's, Newfoundland. I build backend and cloud systems, and I like testing them by trying to break them. I finish a BSc in Computer Science, with a minor in Business, at Memorial University in December 2026, and I'm looking for new-grad roles across Canada.
+I'm a software developer in St. John's, Newfoundland. I work mostly on backend and cloud systems, and lately on tools that keep AI agents in check. I finish my Computer Science degree at Memorial in December 2026 and I'm looking for my first full-time software role in Canada.
+
+When I'm not at a keyboard, I'm learning guitar and working on my French.
 
 [Portfolio](https://d3u8ln2fi2f426.cloudfront.net) | [LinkedIn](https://www.linkedin.com/in/harshit-uppala/) | [Email](mailto:harshit.uppala.2@gmail.com)
 
