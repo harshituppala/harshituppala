@@ -1,8 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
-  <title id="title">Harshit Uppala — Applied AI, Cloud, DevOps and Software Engineering</title>
-  <desc id="desc">Areas of focus and career development.</desc>
-  <rect width="1200" height="250" rx="8" fill="#101b27"/>
-  <path d="M48 36h64" stroke="#ff9b78" stroke-width="3"/>
-  <g fill="#f4f0e8" font-family="Georgia, Times New Roman, serif" letter-spacing="-2"><text x="48" y="128" font-size="88">Harshit Uppala</text></g>
-  <g fill="#b5c2cc" font-family="Arial, Helvetica, sans-serif" font-size="26"><text x="48" y="194">Applied AI · Cloud · DevOps · Software Engineering</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title">
+  <title id="title">Harshit Uppala, software engineer in St. John's, Newfoundland</title>
+  <rect width="1200" height="250" fill="#15222d"/>
+  <text x="48" y="128" font-size="84" textLength="660" lengthAdjust="spacingAndGlyphs" font-weight="800" font-stretch="condensed" fill="#e4eaeb" font-family="'Big Shoulders Display','Arial Narrow','Helvetica Neue',Arial,sans-serif">HARSHIT UPPALA</text>
+  <text x="50" y="176" font-size="24" fill="#b9c5c9" font-family="Georgia,'Times New Roman',serif">Software engineer in St. John's, Newfoundland</text>
+  <path d="M760 110 L806.0 80 L852 110 V200 H760 Z" fill="#b3312a"/>
+  <path d="M862 72 L908.0 42 L954 72 V200 H862 Z" fill="#e2ac1a"/>
+  <path d="M964 126 L1010.0 96 L1056 126 V200 H964 Z" fill="#2b5c8c"/>
+  <path d="M1066 90 L1112.0 60 L1158 90 V200 H1066 Z" fill="#4a7649"/>
+  <rect x="760" y="200" width="398" height="6" fill="#e4eaeb"/>
 </svg>
