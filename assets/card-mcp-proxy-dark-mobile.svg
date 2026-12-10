@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="520" viewBox="0 0 420 520" role="img" aria-labelledby="t">
+  <title id="t">mcp-proxy: AI agent security</title>
+  <rect width="420" height="520" fill="#172631"/>
+  <rect width="420" height="8" fill="#2b5c8c"/>
+  <path d="M34 52 l15 -10 l15 10 v24 h-30 z" fill="#2b5c8c"/><text x="79" y="78" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="600" fill="#a9b7bd">AI agent security</text>
+  <text x="34" y="144" font-family="'Big Shoulders Display','Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="58" font-weight="800" fill="#e4eaeb">mcp-proxy</text>
+  <text x="34" y="208" font-family="Georgia,'Times New Roman',serif" font-size="33" fill="#a9b7bd">A gateway that decides</text><text x="34" y="252" font-family="Georgia,'Times New Roman',serif" font-size="33" fill="#a9b7bd">what an AI agent's</text><text x="34" y="296" font-family="Georgia,'Times New Roman',serif" font-size="33" fill="#a9b7bd">tool call is allowed</text><text x="34" y="340" font-family="Georgia,'Times New Roman',serif" font-size="33" fill="#a9b7bd">to do before it</text><text x="34" y="384" font-family="Georgia,'Times New Roman',serif" font-size="33" fill="#a9b7bd">reaches real systems.</text>
+  <text x="34" y="492" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#a9b7bd">Python, FastAPI</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="520" viewBox="0 0 420 520" role="img" aria-labelledby="t">
+  <title id="t">ZeroSheet: Payments ledger</title>
+  <rect width="420" height="520" fill="#f3f6f6"/>
+  <rect width="420" height="8" fill="#e2ac1a"/>
+  <path d="M34 52 l15 -10 l15 10 v24 h-30 z" fill="#e2ac1a"/><text x="79" y="78" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="600" fill="#4b5b66">Payments ledger</text>
+  <text x="34" y="144" font-family="'Big Shoulders Display','Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="58" font-weight="800" fill="#15222d">ZeroSheet</text>
+  <text x="34" y="208" font-family="Georgia,'Times New Roman',serif" font-size="33" fill="#4b5b66">A double-entry ledger</text><text x="34" y="252" font-family="Georgia,'Times New Roman',serif" font-size="33" fill="#4b5b66">with fraud rules and</text><text x="34" y="296" font-family="Georgia,'Times New Roman',serif" font-size="33" fill="#4b5b66">chargebacks that has</text><text x="34" y="340" font-family="Georgia,'Times New Roman',serif" font-size="33" fill="#4b5b66">to balance to $0.00</text><text x="34" y="384" font-family="Georgia,'Times New Roman',serif" font-size="33" fill="#4b5b66">under load.</text>
+  <text x="34" y="492" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#4b5b66">Python, PostgreSQL</text>
+</svg>
