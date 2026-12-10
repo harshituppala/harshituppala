@@ -23,7 +23,7 @@ I'm a software engineer in St. John's, Newfoundland. I build backend and cloud s
 
 ## Experience
 
-**Software Developer (contract), Zump (Rapido Ride)**, January to September 2025. Surge pricing and fare adjustment logic, and features for the iOS app.
+**Software Developer (contract), Zump (Rapido Ride)**, January to September 2025. Helped build and maintain the iOS and Android app, and worked on surge pricing.
 
 ## Certifications
 
