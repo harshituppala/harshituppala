@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="t">
-  <title id="t">Signal Hill and Cabot Tower, St. John's</title>
-  <rect width="1200" height="120" fill="#e4eaeb"/>
-  <g transform="translate(0 0) scale(1)"><path d="M780 104 C 860 70, 930 52, 1000 50 C 1060 50, 1110 72, 1152 104 Z" fill="#c3ced1"/><rect x="960" y="22" width="34" height="30" fill="#4b5b66"/><rect x="994" y="30" width="22" height="22" fill="#4b5b66"/><rect x="960" y="17" width="5" height="6" fill="#4b5b66"/><rect x="968" y="17" width="5" height="6" fill="#4b5b66"/><rect x="976" y="17" width="5" height="6" fill="#4b5b66"/><rect x="984" y="17" width="5" height="6" fill="#4b5b66"/><rect x="992" y="17" width="5" height="6" fill="#4b5b66"/><rect x="976" y="4" width="2" height="14" fill="#4b5b66"/><path d="M978 5 l10 3 l-10 3 z" fill="#b3312a"/></g>
-  <rect x="48" y="104" width="1104" height="2" fill="#c3ced1"/>
-  <text x="48" y="58" font-family="Georgia,'Times New Roman',serif" font-size="22" fill="#4b5b66">From St. John's</text>
-  <text x="48" y="87" font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#4b5b66">47.56° N, 52.71° W</text>
-</svg>

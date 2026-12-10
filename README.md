@@ -1,34 +1,66 @@
 <picture>
-  <source media="(max-width: 520px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-mobile.svg">
-  <source media="(max-width: 520px)" srcset="assets/hero-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Harshit Uppala, software developer in St. John's, Newfoundland. A row of painted houses whose windows light up one by one." width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Harshit Uppala, cloud AI systems and agents, St. John's, Newfoundland. A drawing of the Cape Spear lighthouses, with the beam flashing across fog." width="100%">
 </picture>
 
-I'm Harshit, a software developer in St. John's, Newfoundland. I work mostly on backend and cloud systems, and lately on tools that keep AI agents in check. I spent most of 2025 building and maintaining Zump's iOS and Android app, and I finish my Computer Science degree at Memorial this December. Right now I'm looking for my first full-time software role in Canada.
+I'm Harshit, a software developer in St. John's, Newfoundland. I build AI systems on the cloud, mostly agents and the checks that show whether their answers can be trusted. I spent most of 2025 building and maintaining Zump's iOS and Android app, and I'm graduating from Memorial University with a degree in Computer Science this December. Right now I'm looking for my first full-time role in Canada working on cloud and AI systems.
 
 When I'm not at a keyboard, I'm learning guitar and working on my French.
 
-[Portfolio](https://d3u8ln2fi2f426.cloudfront.net) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/harshit-uppala/) &nbsp;&nbsp; [Email](mailto:harshit.uppala.2@gmail.com) &nbsp;&nbsp; [Résumé](https://d3u8ln2fi2f426.cloudfront.net/assets/Harshit_Uppala_Resume.pdf)
+[Portfolio](https://d3u8ln2fi2f426.cloudfront.net) &nbsp;&nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/harshit-uppala/) &nbsp;&nbsp;&nbsp; [Email](mailto:harshit.uppala.2@gmail.com) &nbsp;&nbsp;&nbsp; [Résumé](https://d3u8ln2fi2f426.cloudfront.net/assets/Harshit_Uppala_Resume.pdf)
+
+<br>
 
 ### Selected work
 
-<a href="https://github.com/harshituppala/atlas-chaoslab"><picture><source media="(max-width: 520px) and (prefers-color-scheme: dark)" srcset="assets/card-chaoslab-dark-mobile.svg"><source media="(max-width: 520px)" srcset="assets/card-chaoslab-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-chaoslab-dark.svg"><img src="assets/card-chaoslab-light.svg" alt="ATLAS and CHAOSLAB: scores a model's answer and its cited evidence separately, plus the review app it was built to test." width="49%"></picture></a>
-<a href="https://github.com/harshituppala/zerosheet"><picture><source media="(max-width: 520px) and (prefers-color-scheme: dark)" srcset="assets/card-zerosheet-dark-mobile.svg"><source media="(max-width: 520px)" srcset="assets/card-zerosheet-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-zerosheet-dark.svg"><img src="assets/card-zerosheet-light.svg" alt="ZeroSheet: a double-entry payments ledger with fraud rules and chargebacks that balances to $0.00 under load." width="49%"></picture></a>
-<a href="https://github.com/harshituppala/mcp-proxy"><picture><source media="(max-width: 520px) and (prefers-color-scheme: dark)" srcset="assets/card-mcp-proxy-dark-mobile.svg"><source media="(max-width: 520px)" srcset="assets/card-mcp-proxy-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-mcp-proxy-dark.svg"><img src="assets/card-mcp-proxy-light.svg" alt="mcp-proxy: a gateway that decides what an AI agent's tool call is allowed to do." width="49%"></picture></a>
-<a href="https://github.com/tailscale/aperture-recipes/pull/15"><picture><source media="(max-width: 520px) and (prefers-color-scheme: dark)" srcset="assets/card-aperture-dark-mobile.svg"><source media="(max-width: 520px)" srcset="assets/card-aperture-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-aperture-dark.svg"><img src="assets/card-aperture-light.svg" alt="Tailscale Aperture, pull request 15: a guide for routing LangGraph agents through Aperture." width="49%"></picture></a>
+<a href="https://github.com/harshituppala/atlas-chaoslab">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-chaoslab-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/card-chaoslab-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-chaoslab-dark.svg">
+  <img src="assets/card-chaoslab-light.svg" alt="ATLAS and CHAOSLAB: checks whether an AI's answer is backed by the right evidence. Claude Haiku 4.5 got 77.5 percent of labels right but only 49.4 percent with the exact evidence." width="100%">
+</picture>
+</a>
+
+<a href="https://github.com/harshituppala/mcp-proxy">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-mcp-proxy-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/card-mcp-proxy-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-mcp-proxy-dark.svg">
+  <img src="assets/card-mcp-proxy-light.svg" alt="mcp-proxy: a checkpoint between AI agents and company systems with signed tokens, policy checks, redaction, human approval and an audit log." width="100%">
+</picture>
+</a>
+
+<a href="https://github.com/harshituppala/zerosheet">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-zerosheet-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/card-zerosheet-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-zerosheet-dark.svg">
+  <img src="assets/card-zerosheet-light.svg" alt="ZeroSheet: a payments ledger where 50 retries of one payment become exactly one charge." width="100%">
+</picture>
+</a>
+
+<a href="https://github.com/tailscale/aperture-recipes/pull/15">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-aperture-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/card-aperture-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-aperture-dark.svg">
+  <img src="assets/card-aperture-light.svg" alt="Tailscale Aperture pull request 15: routing LangGraph agents through Aperture so agent machines never hold provider API keys." width="100%">
+</picture>
+</a>
+
+<br>
 
 ### Background
 
-Software Developer (contract) at Zump, January to September 2025. AWS Certified Solutions Architect, Associate. BSc in Computer Science with a minor in Business at Memorial University, December 2026.
+- Software Developer (contract) at Zump, January to September 2025
+- AWS Certified Solutions Architect, Associate
+- BSc Computer Science, minor in Business, Memorial University, December 2026
 
-I mostly write Python and TypeScript, and reach for PostgreSQL, Docker, Terraform and AWS.
+Most days I work in Python, Java and TypeScript, with PostgreSQL, Docker, Terraform and AWS.
 
-<picture>
-  <source media="(max-width: 520px) and (prefers-color-scheme: dark)" srcset="assets/footer-dark-mobile.svg">
-  <source media="(max-width: 520px)" srcset="assets/footer-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" alt="Signal Hill and Cabot Tower, St. John's." width="100%">
-</picture>
+<br>
 
-<sub>The artwork on this page is generated by [scripts/build_assets.py](scripts/build_assets.py).</sub>
+<sub>The lettering and the Cape Spear drawing are generated by [scripts/build_assets.py](scripts/build_assets.py). The light flashes three times every 15 seconds, like the real one.</sub>
